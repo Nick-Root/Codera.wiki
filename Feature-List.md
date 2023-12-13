@@ -9,8 +9,9 @@
 
    -Users should be able to delete questions they created.
 
+Routes: `/`, `/questions`, `/questions/:id`, `/current/questions`
 
-## Answers/Comments
+## Comments
    -Users should be able to view all comments on a question.
 
    -Users should be able to create new comments on a question.
@@ -19,12 +20,16 @@
 
    -Users should be able to delete their comments.
 
-## Follow/Save for Later
+Routes: `/questions/:id`, `/current/comments`
+
+## Save for Later
    -Users should be able to view all of their saved questions.
 
    -Users should be able to save a question for later.
 
    -Users should be able to remove a question from their saved questions.
+
+Routes: `/`, `/saved`
 
 ##  Topics/Tags
    -Users should be able to view all topics/tags on a question.
@@ -32,4 +37,6 @@
    -Users should be able to add a topic/tag to their question(s).
 
    -Users should be able to change or remove topics from their questions.
+
+Routes: `/`, `/topics/:id`
 ***
