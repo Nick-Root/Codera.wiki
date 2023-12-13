@@ -73,6 +73,7 @@
     * I can click "Delete" to permanently delete a question I have posted.
       * So that if I have found the answer on my own, I can easily remove it.
 
+
 ## Comments
 
 ### Create Comments
@@ -99,11 +100,11 @@
 
   * When I'm on the `/question/:id` pages:
     * If I’m a logged in user, I should click on an edit button to edit the comments I’ve made. 
-    * So that I can edit my comments if I need to.
-  
- * When I’m on `/comments/current`:
- * I should see a list of questions that I have made comments to with a button to edit comments.
- * So that I can edit all my comments in one place
+      * So that I can edit my comments if I need to.
+ 
+  * When I’m on `/comments/current`:
+    * I should see a list of questions that I have made comments to with a button to edit comments.
+      * So that I can edit all my comments in one place
 
 ### Deleting Comments
 
@@ -111,11 +112,11 @@
 
    * When I'm on the `/question/:id` pages:
     * If I’m a logged in user, I should click on an popup option to delete the comments I’ve made. 
-    * So that I can edit my comments if I need to.
+      * So that I can edit my comments if I need to.
   
- * When I’m on `/comments/current`:
- * I should see a list of questions that I have made comments to with popup option to delete comments.
-  * So that I can delete all my comments in one place
+  * When I’m on `/comments/current`:
+    * I should see a list of questions that I have made comments to with popup option to delete comments.
+      * So that I can delete all my comments in one place
 
 
 
