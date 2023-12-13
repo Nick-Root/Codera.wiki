@@ -45,19 +45,23 @@
 
 * As a logged in user, I want to be able to post new Questions. 
    * When I'm on the home (`/`) page:
-    * I can click on the add questions button create a coding related question.
+      * I can click on the add questions button create a coding related question.
       * So that I can share my question on the forum for other users to respond to.
 
 ### Viewing Questions
 
 * As a logged in _or_ logged out user, I want to be able to view a selection of the most recent questions.
    * When I'm on the home(`/`) page:
-    * I can view questions posted in the order of most recent first.
+     * I can view questions posted in the order of most recent first.
       * So that I can read the recent questions that may interest me.
 
 * As a logged in _or_ logged out user, I want to be able to view a specific question.
    * When I'm on the `/questions/:id` page:
-    * I can view the content of the question.
+      * I can view the content of the question.
+
+* As a logged in user I want to be able to see a list of all of the questions I have created.
+   * When I am on the `/questions/current` page:
+     * I can view all of the questions that I have created.
 
 ### Updating Questions
 
