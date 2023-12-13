@@ -122,7 +122,7 @@
 
 ## Saved Questions
 
-###  Create Saved Questions 
+### Create Saved Questions 
 
 * As a logged in user, by clicking on the save question button I want to be able to save questions to answer later.
    * When I'm on the `/` or `/question/:id` pages:
