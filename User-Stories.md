@@ -38,4 +38,40 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
+## Questions
+
+### Create Questions
+
+* As a logged in user, I want to be able to post new Questions. 
+   * When I'm on the home (`/`) page:
+    * I can click on the add questions button create a coding related question.
+      * So that I can share my question on the forum for other users to respond to.
+
+### Viewing Questions
+
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Questions.
+   * When I'm on the home(`/`) page:
+    * I can view questions posted in the order of most recent first.
+      * So that I can read the recent questions and answers to learn about any topics that may interest me.
+
+* As a logged in _or_ logged out user, I want to be able to view a specific questions and its associated answers.
+   * When I'm on the `/questions/:id` page:
+    * I can view the content of the question, as well as the associated responses.
+
+### Updating Questions
+
+* As a logged in user, I want to be able to edit my questions by clicking an Edit button associated with the question anywhere that the question appears.
+  * When I'm on the `/`, `/questions/:id`, or `/users/:id/questions` pages:
+    * I can click "Edit" to make permanent changes to questions I have posted.
+      * So that I can fix any errors or reword any of my questions. 
+
+### Deleting Questions
+
+* As a logged in user, I want to be able to delete my questions by clicking a Delete button associated with the question anywhere that question appears.
+  * When I'm on the `/`, `/questions/:id`, or `/users/:id/questions` pages:
+    * I can click "Delete" to permanently delete a question I have posted.
+      * So that if I have found the answer on my own, I can easily remove it.
+
+
+
 
