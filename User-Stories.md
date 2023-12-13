@@ -129,5 +129,19 @@
       * If there are any questions that I would like to save for later I can click on the save question button to add to a list of saved 
         questions.
 
+### View Saved Questions
+
+* As a logged in user, by clicking on a “Saved” button, I want to be able to view all my questions saved for later.
+   * When I’m on any page:
+     * A “Saved” button will appear somewhere on the nav bar
+   * When I’m on the ‘/saved’ page:
+     * I want to be able to view questions I’ve saved for later
+
+### Delete Saved Questions
+
+* As a logged in user, by clicking on a “Saved” button, I want to be able to view all my questions saved for later, with a button that gives the option to delete the post from the saved for later section
+   * When I’m on the ‘/saved’ page:
+     *An option to delete posts from my saved for later is available
+
 
 
