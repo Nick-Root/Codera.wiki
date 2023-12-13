@@ -105,6 +105,18 @@
  * I should see a list of questions that I have made comments to with a button to edit comments.
  * So that I can edit all my comments in one place
 
+### Deleting Comments
+
+* As a logged in user, I want to be able to delete my comment by clicking a pop up with the delete option.
+
+   * When I'm on the `/question/:id` pages:
+    * If I’m a logged in user, I should click on an popup option to delete the comments I’ve made. 
+    * So that I can edit my comments if I need to.
+  
+ * When I’m on `/comments/current`:
+ * I should see a list of questions that I have made comments to with popup option to delete comments.
+  * So that I can delete all my comments in one place
+
 
 
 
