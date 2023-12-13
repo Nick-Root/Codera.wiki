@@ -78,14 +78,14 @@
 ### Create Comments
 
 * As a logged in user, I want to be able to post new comments.
-  * When I'm on the `/question/id` page:
+  * When I'm on the `/question/:id` page:
     * I can click on the comment and create a comment
       * So that I can create a comment to a question
 
 ### Viewing Comments
 
 * As a logged in _or_ logged out user, I want to be able to view a list of the comments
-  * When I'm on the `/question/id page:
+  * When I'm on the `/question/:id page:
     * I can view the most recent comments.
       * So that I can read and interact with the most recent comments.
 
