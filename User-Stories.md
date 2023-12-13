@@ -52,11 +52,11 @@
 * As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Questions.
    * When I'm on the home(`/`) page:
     * I can view questions posted in the order of most recent first.
-      * So that I can read the recent questions and answers to learn about any topics that may interest me.
+      * So that I can read the recent questions that may interest me.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific questions and its associated answers.
+* As a logged in _or_ logged out user, I want to be able to view a specific question.
    * When I'm on the `/questions/:id` page:
-    * I can view the content of the question, as well as the associated responses.
+    * I can view the content of the question.
 
 ### Updating Questions
 
