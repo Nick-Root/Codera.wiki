@@ -74,4 +74,36 @@
 
 
 
+### Create Comments
+
+* As a logged in user, I want to be able to post new comments.
+  * When I'm on the `/question/id` page:
+    * I can click on the comment and create a comment
+      * So that I can create a comment to a question
+
+### Viewing Comments
+
+* As a logged in _or_ logged out user, I want to be able to view a list of the comments
+  * When I'm on the `/question/id page:
+    * I can view the most recent comments.
+      * So that I can read and interact with the most recent comments.
+
+ * When I’m on `/comments/current`:
+    * I should see a list of questions that I have made
+
+
+### Updating Comments
+
+* As a logged in user, I want to be able to edit my comments by clicking on a pop up with the delete option.
+
+  * When I'm on the `/question/:id` pages:
+    * If I’m a logged in user, I should click on an edit button to edit the comments I’ve made. 
+    * So that I can edit my comments if I need to.
+  
+ * When I’m on `/comments/current`:
+ * I should see a list of questions that I have made comments to with a button to edit comments.
+ * So that I can edit all my comments in one place
+
+
+
 
