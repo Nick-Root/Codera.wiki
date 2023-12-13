@@ -61,7 +61,7 @@
 ### Updating Questions
 
 * As a logged in user, I want to be able to edit my questions by clicking an Edit button associated with the question anywhere that the question appears.
-  * When I'm on the `/`, `/questions/:id`, or `/users/:id/questions` pages:
+  * When I'm on the `/`, `/questions/:id`, or `/questions/current` pages:
     * I can click "Edit" to make permanent changes to questions I have posted.
       * So that I can fix any errors or reword any of my questions. 
 
