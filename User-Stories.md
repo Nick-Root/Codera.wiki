@@ -39,7 +39,7 @@
       * So that I can easily log out to keep my information secure.
 
 
-# Questions
+## Questions
 
 ### Create Questions
 
@@ -73,7 +73,7 @@
     * I can click "Delete" to permanently delete a question I have posted.
       * So that if I have found the answer on my own, I can easily remove it.
 
-
+## Comments
 
 ### Create Comments
 
