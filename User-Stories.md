@@ -141,7 +141,29 @@
 
 * As a logged in user, by clicking on a “Saved” button, I want to be able to view all my questions saved for later, with a button that gives the option to delete the post from the saved for later section
   * When I’m on the ‘/saved’ page:
-    *An option to delete posts from my saved for later is available
+    * An option to delete posts from my saved for later is available
+
+### Create Topics/Tags on a Question
+
+* As a logged in user, when creating a question, I’m able to add tags to my question
+	* When I’m in the create a question modal:
+		* I should be able to add topics/tags to my question
+
+### View Topics/Tags on a Question
+
+* As a logged in or logged out user, when viewing a question at the `/question/:id` or ‘/’ pages:
+	* Topics/Tags that have been added by the creator are visible somewhere in the 
+           question display box
+
+* As a logged in or logged out user, when viewing the `/topic/:id` page:
+	* All questions relating to the topic appear (with proper tags) 
+
+### Delete Topics/Tags on a Question
+
+* As a logged in user, I should be able to remove topics/tags from my question
+	* When I am editing my question:
+	  * I should have the option to remove topics from the question.
+
 
 
 
