@@ -49,7 +49,7 @@
 
 ### Viewing Questions
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Questions.
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent questions.
    * When I'm on the home(`/`) page:
     * I can view questions posted in the order of most recent first.
       * So that I can read the recent questions that may interest me.
