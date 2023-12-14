@@ -1,6 +1,6 @@
 ![tablesetup](https://github.com/Nick-Root/Codera/assets/135935639/7e9f09f4-f7eb-42cc-ab32-2e7cf7539f8d)
 
-Table Users {
+```js Table Users {
   id Integer Pk
   firstname String
   lastname String
@@ -52,5 +52,7 @@ Ref: SavedQuestions.questionId > Questions.id
 Ref: Comments.userId > Users.id
 Ref: Comments.questionId > Questions.id
 
+
+```
 
 
