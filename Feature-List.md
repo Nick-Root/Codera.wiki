@@ -9,7 +9,7 @@
 
    -Users should be able to delete questions they created.
 
-Routes: `/`, `/questions`, `/questions/:id`, `/current/questions`
+Routes: `/`, `/questions`, `/questions/:id`, `/questions/current`
 
 ## Comments
    -Users should be able to view all comments on a question.
@@ -20,7 +20,7 @@ Routes: `/`, `/questions`, `/questions/:id`, `/current/questions`
 
    -Users should be able to delete their comments.
 
-Routes: `/questions/:id`, `/current/comments`
+Routes: `/questions/:id`, `/comments/current`
 
 ## Save for Later
    -Users should be able to view all of their saved questions.
